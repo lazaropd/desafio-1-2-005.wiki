@@ -13,6 +13,8 @@
 
 [RUBIA Caller](https://github.com/lazaropd/desafio-1-2-005/blob/master/RUBIA_Caller.py)
 
+[See RUBIA on Notebook](https://github.com/lazaropd/desafio-1-2-005/blob/master/Lazaro%20-%20Vers%C3%A3o%20Final%20-%20Exerc%C3%ADcio%20Completo.ipynb)  
+
 
 ### Attributes:
 
